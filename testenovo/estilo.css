@@ -1,0 +1,56 @@
+
+.dl{
+    margin-left: 20px;
+}
+.dl dt{
+    font-weight: bold;
+}
+.dl dd{
+    font-style: italic;
+}
+.img {
+  width: 150px;         /* tamanho da imagem */
+  height: 150px;        /* precisa ter altura e largura iguais */
+  border-radius: 3%;   /* deixa redonda */
+  object-fit: cover;    /* garante que a imagem não deforme */
+  border: 1px solid #000000; /* (opcional) borda ao redor */
+  width: 110px;
+}
+.centro{
+    display: flex;              /* alinha imagem e texto na mesma linha */
+    align-items: center;        /* centraliza verticalmente */
+    gap: 20px;                  /* espaço entre a imagem e o texto */
+    padding: 10px;
+}
+.Field{
+    background-color: rgb(255, 255, 255);
+    width: 960px;
+    border-radius: 2%;
+    margin: 0 auto;
+    border: #000000;
+    padding: auto;
+    
+}
+.cont1{
+     
+    right: auto;
+}
+.logo{
+    width: 15px;
+}
+a{
+    text-decoration: none;
+}
+body{
+    background-image: url(Img/img1.png);
+}
+p{
+    font-family: Arial;
+    margin-left: 20px;
+}
+.p1{
+    margin-left: 0px;
+}
+h2{
+    margin-left: 15px;
+}
